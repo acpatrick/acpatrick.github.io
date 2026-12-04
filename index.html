@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang=en>
+<head>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Perilune: Cutline and Heliograph</title>
+<meta name=description content="Two free public maps built from open satellite and GPS data: Cutline (forest clearing in Virginia) and Heliograph (is RTK GPS working right now).">
+<link rel=canonical href="https://acpatrick.github.io/">
+<meta property="og:title" content="Perilune: Cutline and Heliograph">
+<meta property="og:description" content="Two free public maps built from open satellite and GPS data.">
+<meta property="og:image" content="https://acpatrick.github.io/cutline/og/cutline.png">
+<meta property="og:url" content="https://acpatrick.github.io/">
+<meta name=twitter:card content=summary_large_image>
+<meta name=theme-color content="#0b0b0c">
+<style>
+:root{--bg:#0b0b0c;--ink:#f0efea;--mute:#a09d96;--faint:#68665f;--line:#26252a}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0 auto;max-width:1080px;padding:48px 24px 40px}
+h1{font:600 22px/1.2 Georgia,"Times New Roman",serif;letter-spacing:.02em;margin:0}
+.lede{color:var(--mute);margin:6px 0 36px;max-width:46em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+a{color:inherit}
+.p{display:block;text-decoration:none}
+.p img{display:block;width:100%;height:auto;aspect-ratio:1200/630;border:1px solid var(--line);border-radius:6px;background:#111}
+.p:hover img,.p:focus img{border-color:var(--faint)}
+.p h2{font-size:19px;margin:14px 0 2px}
+.p p{color:var(--mute);margin:0}
+.p span{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--faint)}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;color:var(--faint);font-size:14px}
+footer a{color:var(--mute)}
+</style>
+<script>(function(){try{var q=location.search,s=localStorage;if(/[?&]notrack\b/.test(q)){s.setItem('notrack','1');alert('Done: this browser will not be counted as a visit.')}if(/[?&]track\b/.test(q)){s.removeItem('notrack');alert('Done: this browser counts as a visit again.')}if(s.getItem('notrack'))return}catch(e){}var b=document.createElement('script');b.defer=true;b.src='https://static.cloudflareinsights.com/beacon.min.js';b.setAttribute('data-cf-beacon','{"token": "bd5a5560eb614c39a07f5998be542b20"}');document.head.appendChild(b)})()</script>
+</head>
+<body>
+<h1>Perilune</h1>
+<p class=lede>Two free public maps, built from open satellite and GPS data and checked against the real world. The pictures below are live: each one is redrawn whenever its map updates.</p>
+<div class=two>
+ <a class=p href="cutline/">
+  <img src="cutline/og/cutline.png" alt="Cutline: forest clearing in Virginia, latest total and map by county" width=1200 height=630>
+  <h2><span>Cutline</span></h2>
+  <p>Forest clearing across Virginia this year, found in free Sentinel-2 satellite pictures, with a measured error rate. Look up your county or what was cut near you.</p>
+ </a>
+ <a class=p href="heliograph/">
+  <img src="heliograph/og.png" alt="Heliograph: is RTK GPS working right now, live status from NOAA stations" width=1200 height=630>
+  <h2><span>Heliograph</span></h2>
+  <p>Is RTK GPS working right now? Live from NOAA reference stations every hour, with the chance of trouble at your spot during solar storms.</p>
+ </a>
+</div>
+<footer>Questions or a mistake to report: <a href="mailto:perilune.gps@gmail.com">perilune.gps@gmail.com</a></footer>
+</body>
+</html>
